@@ -1,29 +1,69 @@
 {
   "version": "2.0",
-  "dataset_id": "on005697",
-  "source": "openneuro",
-  "source_id": "ds005697",
+  "pipeline_stage": "validated",
   "title": "PerceiveImagine",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Weilong Li": {},
     "Hua Fan": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds005697.v1.0.2",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on005697",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005697",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.8.0",
-  "recording_modality": [
+  "resource_type_general": "Dataset",
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
   ],
-  "acknowledgements": "This study has received support from the National Key Special Project for the Integration of Biology and Information Technology (BT and IT Integration)"
+  "formats": [
+    ".jpg",
+    ".json",
+    ".m",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "This dataset contains raw 64-channel EEG recordings acquired with a SynAmps2 amplifier from 54 participants performing a visual perception and mental imagery task. Participants viewed an image for 6 seconds and then imagined it for 6 seconds, across a set of 340 images. The data support research on neural correlates of visual perception and imagery, including EEG-based decoding.",
+  "methods_description": "EEG was recorded with a 64-channel SynAmps2 system. In each trial participants viewed an image for 6 seconds, then imagined the image for 6 seconds; 340 images were used in total. Two participants withdrew midway, and six underwent a second recording session because of poor signal quality in the first.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mental imagery"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "image imagination"
+    },
+    {
+      "term": "brain decoding"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Key Special Project for the Integration of Biology and Information Technology (BT and IT Integration)"
+    }
+  ],
+  "source_hash": "0103f79610124886ba89771f030a43c5c768a10738db3a4059b9e131ca58eda9"
 }

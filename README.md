@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on005697-blue)](https://doi.org/10.82901/nemar.on005697)
+
 This dataset consists of electroencephalogram (EEG) signals collected by the 64 channel EEG device SynAmps2.
 
 ###Participants and Conversations

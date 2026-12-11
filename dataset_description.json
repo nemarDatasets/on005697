@@ -15,7 +15,7 @@
       "Version": "9.1"
     }
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds005697.v1.0.2",
+  "DatasetDOI": "10.82901/nemar.on005697",
   "Acknowledgements": "This study has received support from the National Key Special Project for the Integration of Biology and Information Technology (BT and IT Integration)",
   "SourceDatasets": [
     {
@@ -23,5 +23,6 @@
       "URL": "https://openneuro.org/datasets/ds005697/versions/1.0.2",
       "Version": "1.0.2"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }

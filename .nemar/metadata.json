@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PerceiveImagine",
-  "description": "This dataset contains 64-channel EEG recordings acquired with a SynAmps2 amplifier from 54 participants performing a visual perception and mental imagery task. Participants viewed an image for 6 seconds and then imagined it for 6 seconds, across a set of 340 images. The data are provided as raw recordings in BIDS format.",
-  "methods_description": "EEG was recorded with a 64-channel SynAmps2 system. In each trial participants viewed an image for 6 seconds and then imagined the image for 6 seconds; 340 images were used in total. Six participants underwent a second recording session because of poor signal quality in the first, and two participants withdrew midway.",
+  "description": "This dataset contains 64-channel EEG recordings acquired with a SynAmps2 amplifier from 54 participants performing a visual perception and mental imagery task. Participants viewed each of 340 images for 6 seconds and then imagined the viewed image for 6 seconds. The dataset provides the original raw recordings, supporting research on neural correlates of visual perception and imagery.",
+  "methods_description": "EEG was recorded with a 64-channel SynAmps2 system. In each trial, participants viewed an image for 6 seconds and then imagined it for 6 seconds, across 340 images. Two participants withdrew midway, and six underwent a second recording session because of poor signal quality in the first.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,10 @@
       "term": "visual perception"
     },
     {
-      "term": "image imagination"
+      "term": "image viewing"
     },
     {
-      "term": "brain-computer interface"
+      "term": "imagination"
     }
   ],
   "related_identifiers": [
@@ -63,7 +63,8 @@
     ".m",
     ".md",
     ".set",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0103f79610124886ba89771f030a43c5c768a10738db3a4059b9e131ca58eda9"
+  "source_hash": "7fb43f4ac199f92952f870df10c20d53bcc0d586932633b9f940931c2290f133"
 }
